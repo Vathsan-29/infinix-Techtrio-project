@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ScholarMatch — Scholarship Eligibility & Recommendation Platform
 
 Flask + SQLite full-stack web application (REST API + single-page frontend in `static/`).
@@ -111,3 +112,6 @@ Note the two id types under `/api/applications`: `<scholarship_id>/submit` and `
 - **Documents:** PDF/PNG/JPG, 2 MB max, file signature checked, stored under a random name in `uploads/<user_id>/`. Re-uploading replaces the file and resets status to `Pending`. Verified documents and documents in active applications cannot be deleted.
 - **Scholarships:** Scholarships with existing applications cannot be deleted (set `is_active` to false instead).
 - **Security note:** Set `SECRET_KEY` via environment variable in production (`LOCAL_DEMO_RESET=0` disables returning `demo_reset_code` in forgot-password responses when an external mail service is wired).
+=======
+# infinix-Techtrio-project
+>>>>>>> 2b9eb36320bdb376f8e753a6359e855525c945b4
